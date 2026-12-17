@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herbário Digital - Agronegócio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <!-- ESPAÇO PARA O LOGO DO COLÉGIO: Substitua 'logo-colegio.png' pelo nome do seu arquivo no GitHub -->
+            <div class="logo-box">
+                <img src="logo-colegio.png" alt="Logo do Colégio" id="logo-escola" onerror="this.style.display='none'">
+            </div>
+            <div class="header-titles">
+                <h1>Caderno de Campo Digital</h1>
+                <p>Projeto Interdisciplinar • Técnico em Agronegócio</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Formulário de Registro -->
+        <section class="card form-section">
+            <h2>Registrar Nova Planta</h2>
+            <form id="planta-form">
+                <div class="grid-inputs">
+                    <input type="text" id="nome" placeholder="Nome Popular (ex: Milho)" required>
+                    <input type="text" id="cientifico" placeholder="Nome Científico (ex: Zea mays)">
+                    <input type="text" id="aluno" placeholder="Nome do Aluno / Equipe" required>
+                    <input type="date" id="data" required>
+                </div>
+                
+                <textarea id="caracteristicas" rows="3" placeholder="Características morfológicas, solo, adubação e observações de manejo..." required></textarea>
+                
+                <div class="file-input">
+                    <label for="foto">Foto do Cultivo:</label>
+                    <input type="file" id="foto" accept="image/*" required>
+                </div>
+
+                <button type="submit">Adicionar ao Catálogo</button>
+            </form>
+        </section>
+
+        <!-- Vitrine de Plantas Cadastradas -->
+        <section>
+            <h2>Cultivos Registrados</h2>
+            <div id="galeria-plantas" class="grid-galeria"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
